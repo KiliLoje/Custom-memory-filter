@@ -5,6 +5,10 @@ from filter import filter
 
 ram = []
 
+if len(argv) != 2:
+    print("Error: Inavlid Number of Arguments")
+    print("Usage: ./progam /path/to/ram_export.csv")
+
 with open(argv[1], newline='') as ramfile:
 
     spamreader = csv.reader(ramfile)
